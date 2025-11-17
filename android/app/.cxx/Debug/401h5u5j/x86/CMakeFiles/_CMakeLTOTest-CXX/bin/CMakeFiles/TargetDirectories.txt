@@ -1,0 +1,4 @@
+C:/Users/vinee/Desktop/Solmindz/RIGHTPREP/RightPrep/android/app/.cxx/Debug/401h5u5j/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+C:/Users/vinee/Desktop/Solmindz/RIGHTPREP/RightPrep/android/app/.cxx/Debug/401h5u5j/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+C:/Users/vinee/Desktop/Solmindz/RIGHTPREP/RightPrep/android/app/.cxx/Debug/401h5u5j/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+C:/Users/vinee/Desktop/Solmindz/RIGHTPREP/RightPrep/android/app/.cxx/Debug/401h5u5j/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir
